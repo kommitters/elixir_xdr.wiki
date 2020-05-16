@@ -1,4 +1,6 @@
 ```elixir
+```
+```elixir
 defmodule XDR.UnionStatementType do
   @behaviour XDR.Declaration
   alias XDR.StatementType
