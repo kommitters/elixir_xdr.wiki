@@ -1,5 +1,5 @@
 ```elixir
-defmodule StatementType do
+defmodule XDR.StatementType do
   @behaviour XDR.Declaration
 
   defstruct declarations: nil, identifier: nil
@@ -12,7 +12,7 @@ defmodule StatementType do
   ]
 
   def new(identifier),
-    do: %UnionStatementType{declarations: @statement_type, identifier: identifier}
+    do: %XDR.StatementType{declarations: @statement_type, identifier: identifier}
 
   @impl XDR.Declaration
   defdelegate encode_xdr(enum), to: XDR.Enum
