@@ -1,5 +1,5 @@
 ```elixir
-defmodule ComplementBinarySize do
+defmodule XDR.ComplementBinarySize do
   @behaviour XDR.Declaration
 
   # We can define the static length for this implementation
@@ -7,11 +7,11 @@ defmodule ComplementBinarySize do
 
   defstruct opaque: nil, length: nil
 
-  @type t :: %ComplementBinarySize{opaque: binary, length: integer}
+  @type t :: %XDR.ComplementBinarySize{opaque: binary, length: integer}
 
   # The received value must be binary
   def new(bytes) do
-    %ComplementBinarySize{opaque: bytes, length: @length}
+    %XDR.ComplementBinarySize{opaque: bytes, length: @length}
   end
 
   @impl XDR.Declaration
