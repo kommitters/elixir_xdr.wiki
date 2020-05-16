@@ -78,9 +78,9 @@ end
 ```
 ## Union
 ```elixir
-iex(1)> XDR.UnionStatement.new(:SCP_ST_NOMINATE) |> XDR.UnionStatement.encode_xdr()
+iex(1)> XDR.UnionStatement.new(:ST_NOMINATE) |> XDR.UnionStatement.encode_xdr()
 {:ok, <<0, 0, 0, 3, 64, 93, 112, 164>>}
 
 iex(3)> XDR.UnionStatement.decode_xdr(<<0, 0, 0, 3, 64, 93, 112, 164>>)
-{:ok, {{:SCP_ST_NOMINATE, %XDR.Float{float: 3.4600000381469727}}, ""}}
+{:ok, {{:ST_NOMINATE, %XDR.Float{float: 3.4600000381469727}}, ""}}
 ```
