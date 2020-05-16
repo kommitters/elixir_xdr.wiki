@@ -1,10 +1,10 @@
 ```elixir
-defmodule OptionalString do
+defmodule XDR.OptionalString do
   @behaviour XDR.Declaration
 
   defstruct type: nil
 
-  def new(type), do: %OptionalString{type: type}
+  def new(type), do: %XDR.OptionalString{type: type}
 
   defdelegate encode_xdr(type), to: XDR.Optional
   defdelegate encode_xdr!(type), to: XDR.Optional
