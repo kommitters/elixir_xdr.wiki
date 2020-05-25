@@ -40,7 +40,7 @@ defmodule XDR.UnionStatementdo
   @behaviour XDR.Declaration
   alias XDR.Statement
 
-  defstruct discriminant: XDR.Enum, arms: nil, struct: nil
+  defstruct discriminant: XDR.Enum, arms: nil
 
   @arms [
     ST_PREPARE: XDR.Int.new(60),
